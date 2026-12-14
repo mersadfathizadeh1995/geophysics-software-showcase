@@ -10,23 +10,23 @@ Seven illustrated tutorials cover three ways of investigating the subsurface. Ea
 
 ## HV_Pro · From a station spectrum to a subsurface model
 
-Calculate [horizontal-to-vertical spectral ratios](hv_pro/hvsr_analysis/README.md) and inspect the peaks. Follow station observations into a [bedrock map](hv_pro/bedrock_mapping/README.md), or [invert a curve](hv_pro/hv_invert/README.md) and [test the contribution of individual interfaces](hv_pro/hv_strip/README.md).
+Open a project in **HV Hub** and inspect the time windows behind a station’s horizontal-to-vertical spectral ratio (H/V). Use the selected peaks to map depth to bedrock, or fit a velocity profile to the measured curve and examine the contribution of individual interfaces.
 
-<a href="hv_pro/bedrock_mapping/images/44-field-section.png"><img src="hv_pro/bedrock_mapping/images/44-field-section.png" width="850" alt="Cross-section with a green ground surface, a brown modeled rock surface and a logged contact"></a>
+<a href="hv_pro/images/project-and-analysis.png"><img src="hv_pro/images/project-and-analysis.png" width="900" alt="HV Hub module selector beside the HVSR Analysis processing workspace with individual window curves, a primary peak and display controls"></a>
 
-*The field section compares modeled bedrock elevation with a borehole contact at the same position.*
+*HV Hub lists the four modules at left. HVSR Analysis shows the individual windows and the primary peak at 16.31 Hz for Station A.*
 
-[Inspect the section and contact](hv_pro/bedrock_mapping/chapters/04-maps-sections.md#bm-log) · [Choose an HV_Pro workflow](hv_pro/README.md)
+**[Explore the four HV_Pro tutorials](hv_pro/README.md)** · [Start with a Hub project](hv_pro/hvsr_analysis/README.md#hub-create)
 
 ## SW_Pro · Surface-wave dispersion
 
-Use [SW_Transform](sw_pro/sw_transform/README.md) to estimate phase velocity from field recordings. In [SW_Trim](sw_pro/sw_trim/README.md), compare the measurements, group compatible curves and save the averages for Dinver.
+Organize field acquisitions in **SW_Pro**, transform shot records into dispersion images in **SW_Transform** and review phase velocities in **SW_Trim**. Combine active and passive measurements and save group averages for Dinver.
 
-<a href="sw_pro/sw_transform/images/10-spectrum.png"><img src="sw_pro/sw_transform/images/10-spectrum.png" width="790" alt="Rayleigh dispersion image with measured phase velocities along the energy ridge"></a>
+<a href="sw_pro/images/project-and-tools.png"><img src="sw_pro/images/project-and-tools.png" width="900" alt="SW Pro project inventory above the SW Transform receiver geometry and waveforms and the SW Trim frequency canvas with its Layers panel"></a>
 
-*White picks trace phase velocity as frequency changes. Check the underlying spectrum before combining curves.*
+*The project manager lists the marked runs. Below, SW_Transform shows the receiver array and traces, and SW_Trim displays the dispersion spectrum and picks by source offset.*
 
-[Read the two-part workflow](sw_pro/README.md) · [Inspect the grouped output](sw_pro/sw_trim/README.md#save-the-group-averages-for-dinver)
+**[Explore both SW_Pro tutorials](sw_pro/README.md)** · [SW_Transform](sw_pro/sw_transform/README.md) · [SW_Trim](sw_pro/sw_trim/README.md)
 
 ## FWI_Pro · Full-waveform inversion
 
